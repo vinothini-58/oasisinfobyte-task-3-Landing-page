@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fitness & Yoga</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+        }
+
+        /* Navbar */
+       /* Navbar - Medium Size */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 25px;   /* reduced height */
+    background-color: #2ecc71;
+}
+
+.logo {
+    color: white;
+    font-size: 20px;     /* reduced logo size */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 15px;  /* reduced spacing */
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    font-size: 14px;    /* reduced menu text */
+}
+        /* Hero Section */
+        .hero {
+            height: 65vh;
+            background:
+                linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url("images/hero-yoga.jpg");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero h1 {
+            font-size: 34px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            background-color: white;
+            color: #27ae60;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* About Section */
+        .about {
+            padding: 50px;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        .about-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .about-content img {
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        /* Programs Section */
+        .programs {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .program-cards {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+        }
+
+        .card {
+            width: 30%;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #27ae60;
+            margin-bottom: 10px;
+        }
+
+        /* Benefits */
+        .benefits {
+            padding: 50px;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        .benefits ul {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .benefits li {
+            margin: 10px 0;
+        }
+
+        /* Contact */
+        .contact {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .contact form {
+            max-width: 400px;
+            margin: auto;
+        }
+
+        .contact input,
+        .contact textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+
+            .about-content {
+                flex-direction: column;
+            }
+
+            .program-cards {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card {
+                width: 80%;
+                margin-bottom: 20px;
+            }
+
+            .navbar {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2 class="logo">FitYoga</h2>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+    <h1>Fitness & Yoga for Healthy Life</h1>
+    <p>Balance your body, mind, and soul</p>
+    
+    <!-- Join Today Button -->
+    <button class="btn" onclick="location.href='#contact'">Join Today</button>
+</section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <div class="about-content">
+            <img src="C:\Users\vinot\Downloads\woman-lotus-pose-park.jpg" alt="Yoga">
+            <p>
+                We provide professional fitness and yoga training to improve
+                flexibility, strength, and mental peace. Our programs are
+                suitable for all levels.
+            </p>
+        </div>
+    </section>
+
+    <!-- Programs -->
+    <section class="programs" id="programs">
+        <h2>Our Programs</h2>
+        <div class="program-cards">
+
+            <div class="card">
+                <img src="C:\Users\vinot\Downloads\teenage-girl-doing-crescent-lunge-pose.jpg" alt="Yoga">
+                <h3>Yoga Training</h3>
+                <p>Improve flexibility and posture.</p>
+            </div>
+
+            <div class="card">
+                <img src="C:\Users\vinot\Downloads\people-working-out-indoors-together-with-dumbbells.jpg" alt="Fitness">
+                <h3>Fitness Workout</h3>
+                <p>Strength and cardio workouts.</p>
+            </div>
+
+            <div class="card">
+                <img src="C:\Users\vinot\Downloads\woman-sitting-yoga-pose-beach.jpg" alt="Meditation">
+                <h3>Meditation</h3>
+                <p>Reduce stress and improve focus.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits">
+        <h2>Why Choose Us</h2>
+        <ul>
+            <li>Certified Trainers</li>
+            <li>Beginner Friendly</li>
+            <li>Flexible Timings</li>
+            <li>Healthy Lifestyle Guidance</li>
+        </ul>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="successMessage" style="display:none; color: green; margin-top:10px;">
+        ✅ Message sent successfully!
+    </p>
+</section>
+<script>
+    const form = document.getElementById("contactForm");
+    const successMessage = document.getElementById("successMessage");
+
+    form.addEventListener("submit", function(e) {
+        e.preventDefault(); // Prevent page reload
+        successMessage.style.display = "block"; // Show message
+
+        // Optional: Hide the message after 3 seconds
+        setTimeout(() => {
+            successMessage.style.display = "none";
+            form.reset(); // Clear form inputs
+        }, 3000);
+    });
+</script>
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 FitYoga. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
